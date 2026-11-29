@@ -1,3 +1,3 @@
 This is the first change hopefully it isnt a fail
-Second line
+second line!
 I am wondering if this will have a new line character or not

@@ -1,0 +1,8 @@
+*   f00bd23 Merge second-branch and keep mains version of line 2
+|\  
+| * 2f6c92f edit second line on second-branch
+* | ca619c9 main branch change on second line
+|/  
+* abcabd5  final change to txt file
+* fdf76a6 Added some more text
+* 6eca3fd Add the first line of text
